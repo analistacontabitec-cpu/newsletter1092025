@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<!-- saved from url=(0116)https://page.gensparksite.com/jupyter/tooluse_vqQyvXCFSx2z8fBAhrIZgA/output/newsletter_contabitec_setembro_2025.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter Contabitec - Setembro 2025</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Newsletter Contabitec - Setembro 2025_files/css2" rel="stylesheet">
+    <link rel="stylesheet" href="./Newsletter Contabitec - Setembro 2025_files/all.min.css">
+    <style>
+        :root {
+            --primary-teal: rgb(118, 171, 147);
+            --primary-navy: rgb(24, 43, 74);
+            --light-teal: rgba(118, 171, 147, 0.1);
+            --light-navy: rgba(24, 43, 74, 0.1);
+            --gradient: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-teal) 100%);
+            --shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            --radius: 16px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(45deg, #f8fafb 0%, #e8f4f0 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        .header {
+            background: var(--gradient);
+            padding: 2rem 0;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/></svg>') repeat;
+            animation: float 20s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px) translateX(0px); }
+            50% { transform: translateY(-10px) translateX(5px); }
+            100% { transform: translateY(0px) translateX(0px); }
+        }
+
+        .header h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 3rem 0;
+        }
+
+        .section {
+            background: white;
+            margin: 2rem 0;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .section-header {
+            background: var(--gradient);
+            color: white;
+            padding: 1.5rem 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .section-header i {
+            font-size: 1.5rem;
+        }
+
+        .section-header h2 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .section-content {
+            padding: 2rem;
+        }
+
+        /* Cards Grid */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .card {
+            background: white;
+            border: 2px solid var(--light-teal);
+            border-radius: var(--radius);
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: var(--primary-teal);
+            transform: scale(1.02);
+            box-shadow: var(--shadow);
+        }
+
+        /* Alert Styles */
+        .alert {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            color: white;
+            padding: 1rem 1.5rem;
+            border-radius: var(--radius);
+            margin: 1rem 0;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(255, 107, 107, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(255, 107, 107, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 107, 107, 0); }
+        }
+
+        .alert i {
+            font-size: 1.2rem;
+        }
+
+        /* Success Alert */
+        .success {
+            background: linear-gradient(45deg, var(--primary-teal), #27ae60);
+            animation: none;
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            background: var(--gradient);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(118, 171, 147, 0.4);
+        }
+
+        /* Investment Cards */
+        .investment-card {
+            background: linear-gradient(135deg, var(--light-navy), var(--light-teal));
+            border: none;
+            text-align: center;
+        }
+
+        .investment-card .price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-navy);
+            margin: 0.5rem 0;
+        }
+
+        /* FOFA Section */
+        .fofa-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .fofa-item {
+            background: var(--light-teal);
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            border-left: 4px solid var(--primary-teal);
+        }
+
+        .fofa-item h4 {
+            color: var(--primary-navy);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Timeline */
+        .timeline {
+            background: var(--light-navy);
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            margin: 1rem 0;
+        }
+
+        .timeline h4 {
+            color: var(--primary-navy);
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--primary-navy);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .section-content {
+                padding: 1.5rem;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .fofa-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+<style>
+            @keyframes slideInDown {
+                from {
+                    transform: translate3d(0, -100%, 0);
+                    visibility: visible;
+                }
+                to {
+                    transform: translate3d(0, 0, 0);
+                }
+            }
+        </style><style id="_goober"> .go1475592160{height:0;}.go1671063245{height:auto;}.go1888806478{display:flex;flex-wrap:wrap;flex-grow:1;}@media (min-width:600px){.go1888806478{flex-grow:initial;min-width:288px;}}.go167266335{background-color:#313131;font-size:0.875rem;line-height:1.43;letter-spacing:0.01071em;color:#fff;align-items:center;padding:6px 16px;border-radius:4px;box-shadow:0px 3px 5px -1px rgba(0,0,0,0.2),0px 6px 10px 0px rgba(0,0,0,0.14),0px 1px 18px 0px rgba(0,0,0,0.12);}.go3162094071{padding-left:20px;}.go3844575157{background-color:#313131;}.go1725278324{background-color:#43a047;}.go3651055292{background-color:#d32f2f;}.go4215275574{background-color:#ff9800;}.go1930647212{background-color:#2196f3;}.go946087465{display:flex;align-items:center;padding:8px 0;}.go703367398{display:flex;align-items:center;margin-left:auto;padding-left:16px;margin-right:-8px;}.go3963613292{width:100%;position:relative;transform:translateX(0);top:0;right:0;bottom:0;left:0;min-width:288px;}.go1141946668{box-sizing:border-box;display:flex;max-height:100%;position:fixed;z-index:1400;height:auto;width:auto;transition:top 300ms ease 0ms,right 300ms ease 0ms,bottom 300ms ease 0ms,left 300ms ease 0ms,max-width 300ms ease 0ms;pointer-events:none;max-width:calc(100% - 40px);}.go1141946668 .notistack-CollapseWrapper{padding:6px 0px;transition:padding 300ms ease 0ms;}@media (max-width:599.95px){.go1141946668{width:100%;max-width:calc(100% - 32px);}}.go3868796639 .notistack-CollapseWrapper{padding:2px 0px;}.go3118922589{top:14px;flex-direction:column;}.go1453831412{bottom:14px;flex-direction:column-reverse;}.go4027089540{left:20px;}@media (min-width:600px){.go4027089540{align-items:flex-start;}}@media (max-width:599.95px){.go4027089540{left:16px;}}.go2989568495{right:20px;}@media (min-width:600px){.go2989568495{align-items:flex-end;}}@media (max-width:599.95px){.go2989568495{right:16px;}}.go4034260886{left:50%;transform:translateX(-50%);}@media (min-width:600px){.go4034260886{align-items:center;}}</style></head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 style="animation: 0.8s ease-out 0s 1 normal none running slideInDown;"><i class="fas fa-building"></i> CONTABITEC</h1>
+            <p>Newsletter Setembro 2025</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <!-- Seção Comunicados -->
+            <section class="section" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                <div class="section-header">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h2>Comunicados Importantes</h2>
+                </div>
+                <div class="section-content">
+                    <div class="alert">
+                        <i class="fas fa-calendar-times"></i>
+                        <div>
+                            <strong>ATENÇÃO:</strong> Não serão efetuados atendimentos no mês 09/2025. Portanto, tomem cuidado para não deixar chamados em aberto no final do expediente de sexta feira. Reafirmem quando necessário aos clientes sobre o assunto.
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3><i class="fas fa-clipboard-list"></i> Solicitações de Demandas</h3>
+                        <p>Solicitações de demandas para acompanhamento colocar no acessórias para ficar registro e tendo as informações dos passos.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3><i class="fas fa-chart-line"></i> Registro de Inconformidades</h3>
+                        <p>Quando ocorrem inconformidades que geram retrabalho, retificação de obrigações acessórias ou documentação efetuar o registro nesse planilhamento.</p>
+                        <br>
+                        <a href="https://docs.google.com/spreadsheets/d/1kcqeBCDnjQnIrOWPkUsAu-HQTMVkC7Jx0qC0N9d07aM/edit?gid=0#gid=0" class="btn" target="_blank">
+                            <i class="fas fa-external-link-alt"></i> Acessar Planilha
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <!-- Seção Nova Colaboradora -->
+            <section class="section" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                <div class="section-header">
+                    <i class="fas fa-user-plus"></i>
+                    <h2>Boas-vindas</h2>
+                </div>
+                <div class="section-content">
+                    <div class="alert success">
+                        <i class="fas fa-heart"></i>
+                        <div>
+                            <strong>Nova Colaboradora!</strong> Sabrina Rampelotto Löbler iniciará na segunda dia 15/09 no setor Contábil.
+                        </div>
+                    </div>
+
+                    <div class="card" style="text-align: center; background: linear-gradient(135deg, var(--light-teal), var(--light-navy));">
+                        <h3><i class="fas fa-hands-helping"></i> Vamos Acolher!</h3>
+                        <p style="font-size: 1.1rem; margin-top: 1rem;">
+                            🌟 <em>"Juntos somos mais fortes! Vamos receber a Sabrina com muito carinho e compartilhar nossa experiência para que ela se sinta parte da equipe Contabitec desde o primeiro dia."</em> 🌟
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <!-- Seção Investimentos em Tecnologia -->
+            <section class="section" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                <div class="section-header">
+                    <i class="fas fa-rocket"></i>
+                    <h2>Investimentos em Tecnologia</h2>
+                </div>
+                <div class="section-content">
+                    <p style="text-align: center; font-size: 1.1rem; margin-bottom: 2rem;">
+                        <i class="fas fa-info-circle"></i> <strong>*Acessos disponíveis no APPSENHAS</strong>
+                    </p>
+
+                    <div class="cards-grid">
+                        <div class="card investment-card">
+                            <i class="fab fa-microsoft" style="font-size: 3rem; color: var(--primary-navy); margin-bottom: 1rem;"></i>
+                            <h3>Microsoft 365</h3>
+                            <div class="price">R$ 1.002,00</div>
+                            <p>anual</p>
+                        </div>
+
+                        <div class="card investment-card">
+                            <i class="fas fa-chart-pie" style="font-size: 3rem; color: var(--primary-navy); margin-bottom: 1rem;"></i>
+                            <h3>Gamma App + IOF</h3>
+                            <div class="price">R$ 745,20</div>
+                            <p>anual</p>
+                        </div>
+
+                        <div class="card investment-card">
+                            <i class="fas fa-brain" style="font-size: 3rem; color: var(--primary-navy); margin-bottom: 1rem;"></i>
+                            <h3>Genspark AI + IOF</h3>
+                            <div class="price">R$ 1.440,53</div>
+                            <p>anual</p>
+                        </div>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 2rem; padding: 1rem; background: var(--light-teal); border-radius: var(--radius);">
+                        <h4 style="color: var(--primary-navy);">
+                            <i class="fas fa-calculator"></i> Total Investido: 
+                            <span style="font-size: 1.5rem; color: var(--primary-teal);">R$ 3.187,73</span> anuais
+                        </h4>
+                    </div>
+                </div>
+            </section>
+            <!-- Seção Dinâmica FOFA -->
+            <section class="section" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                <div class="section-header">
+                    <i class="fas fa-users"></i>
+                    <h2>Primeiro FOFA - 13/09</h2>
+                </div>
+                <div class="section-content">
+                    <div style="text-align: center; margin-bottom: 2rem;">
+                        <h3 style="color: var(--primary-navy); font-size: 1.5rem;">
+                            <i class="fas fa-lightbulb"></i> O que é FOFA?
+                        </h3>
+                    </div>
+
+                    <div class="fofa-grid">
+                        <div class="fofa-item">
+                            <h4><i class="fas fa-muscle" style="color: #27ae60;"></i> Forças (internas)</h4>
+                            <p>O que a empresa faz bem? Quais são seus diferenciais (ex.: tecnologia própria, equipe especializada, relacionamento com clientes)?</p>
+                        </div>
+
+                        <div class="fofa-item">
+                            <h4><i class="fas fa-chart-line" style="color: #3498db;"></i> Oportunidades (externas)</h4>
+                            <p>Tendências do mercado, novas legislações, tecnologias, ou nichos a explorar.</p>
+                        </div>
+
+                        <div class="fofa-item">
+                            <h4><i class="fas fa-exclamation-triangle" style="color: #f39c12;"></i> Fraquezas (internas)</h4>
+                            <p>Onde há falhas ou limitações (ex.: dependência de poucos clientes, processos manuais, rotatividade de equipe)?</p>
+                        </div>
+
+                        <div class="fofa-item">
+                            <h4><i class="fas fa-shield-alt" style="color: #e74c3c;"></i> Ameaças (externas)</h4>
+                            <p>Concorrência, mudanças econômicas, crises setoriais, alterações legais que podem impactar.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline">
+                        <h4><i class="fas fa-clock"></i> Como vai funcionar:</h4>
+                        <ul style="list-style: none; padding-left: 0;">
+                            <li style="margin: 0.5rem 0; padding: 0.5rem 0; border-bottom: 1px solid rgba(24,43,74,0.2);">
+                                <i class="fas fa-users" style="color: var(--primary-teal);"></i> 
+                                <strong>Divisão:</strong> Seremos divididos em 2 grupos
+                            </li>
+                            <li style="margin: 0.5rem 0; padding: 0.5rem 0; border-bottom: 1px solid rgba(24,43,74,0.2);">
+                                <i class="fas fa-comments" style="color: var(--primary-teal);"></i> 
+                                <strong>Discussão:</strong> Cada grupo irá discutir os pontos de dois quadrantes (FO ou FA) e depois trocaremos os temas
+                            </li>
+                            <li style="margin: 0.5rem 0; padding: 0.5rem 0; border-bottom: 1px solid rgba(24,43,74,0.2);">
+                                <i class="fas fa-presentation" style="color: var(--primary-teal);"></i> 
+                                <strong>Apresentação:</strong> No final, cada grupo apresentará suas ideias
+                            </li>
+                            <li style="margin: 0.5rem 0; padding: 0.5rem 0; border-bottom: 1px solid rgba(24,43,74,0.2);">
+                                <i class="fas fa-clipboard-check" style="color: var(--primary-teal);"></i> 
+                                <strong>Organização:</strong> Todos os pontos levantados serão organizados em um quadro único
+                            </li>
+                            <li style="margin: 0.5rem 0; padding: 0.5rem 0;">
+                                <i class="fas fa-vote-yea" style="color: var(--primary-teal);"></i> 
+                                <strong>Votação:</strong> Cada participante votará nos itens mais relevantes para o futuro do escritório
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div style="text-align: center; margin: 2rem 0;">
+                        <div class="alert success" style="margin: 1rem 0;">
+                            <i class="fas fa-birthday-cake"></i>
+                            <div>
+                                <strong>Intervalo Especial!</strong> Teremos um intervalo para o lanche de aniversário da Marcia. 🎂
+                            </div>
+                        </div>
+
+                        <div class="card" style="background: linear-gradient(135deg, var(--light-navy), var(--light-teal)); text-align: center;">
+                            <h3><i class="fas fa-tshirt"></i> Dress Code</h3>
+                            <p><strong>Pedimos que todas venham uniformizadas (blusa verde).</strong></p>
+                            <p>Vamos fazer algumas fotos durante a dinâmica e no encerramento! 📸</p>
+                        </div>
+                    </div>
+
+                    <div style="background: var(--gradient); color: white; padding: 1.5rem; border-radius: var(--radius); text-align: center; margin-top: 2rem;">
+                        <h3><i class="fas fa-star"></i> A sua participação é essencial para que possamos crescer juntos!</h3>
+                        <p style="margin-top: 0.5rem;">O resultado será um mapa estratégico coletivo, que servirá de base para definirmos nossas prioridades.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p><i class="fas fa-building"></i> <strong>CONTABITEC</strong> - Newsletter Setembro 2025</p>
+            <p style="margin-top: 0.5rem; opacity: 0.8;">
+                <i class="fas fa-heart" style="color: var(--primary-teal);"></i> 
+                Construindo o futuro juntos
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Adicionar animações suaves ao carregar a página
+        document.addEventListener('DOMContentLoaded', function() {
+            // Fade in das seções
+            const sections = document.querySelectorAll('.section');
+            sections.forEach((section, index) => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    section.style.transition = 'all 0.6s ease';
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+
+            // Animação do header
+            const header = document.querySelector('.header h1');
+            if (header) {
+                header.style.animation = 'slideInDown 0.8s ease-out';
+            }
+        });
+
+        // Adicionar keyframes para animação
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes slideInDown {
+                from {
+                    transform: translate3d(0, -100%, 0);
+                    visibility: visible;
+                }
+                to {
+                    transform: translate3d(0, 0, 0);
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+
+</body></html>
